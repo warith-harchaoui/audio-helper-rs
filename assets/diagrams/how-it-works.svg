@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1237 432" width="1237" height="432" role="img" aria-labelledby="ahr-title ahr-desc" font-family="Roboto, 'Helvetica Neue', Arial, sans-serif">
   <title id="ahr-title">How audio-helper-rs works: one audio file in, ffmpeg driven from typed Rust, files and PCM out</title>
-  <desc id="ahr-desc">A left-to-right plate. In: an audio or video file, named by a path on this machine. The work, in three numbered stages: ffprobe answers whether there is an audio stream at all and how long it runs; ffmpeg decodes the result into f32 samples held in memory, mono by default; and the file-level operations cut, join and pad on exact timestamps. Out: files written beside your input, plus PCM buffers in memory. Underneath, one crate that forbids unsafe code and documents every public item, driving the ffmpeg and ffprobe binaries you install yourself. It is reached through three surfaces: a Rust API, a clap command line behind an opt-in feature, and an agent skill. The caption records that nothing is downloaded and nothing leaves the machine.</desc>
+  <desc id="ahr-desc">A left-to-right plate. In: an audio or video file, named by a path on this machine. The work, in three numbered stages: ffprobe answers whether there is an audio stream at all and how long it runs; ffmpeg decodes the result into f32 samples held in memory, mono by default; and the file-level operations convert, with the encoder measured on this machine, then cut, join and pad on exact timestamps. Out: files written beside your input, plus PCM buffers in memory. Underneath, one crate that forbids unsafe code and documents every public item, driving the ffmpeg and ffprobe binaries you install yourself. It is reached through three surfaces: a Rust API, a clap command line behind an opt-in feature, and an agent skill. The caption records that nothing is downloaded and nothing leaves the machine.</desc>
   <style>
     .panel      { fill: #ffffff; stroke: #d6d6d6; stroke-width: 1.5; }
     .panel-label{ fill: #6b6b6b; font-size: 13px; font-weight: 600; letter-spacing: .08em; }
@@ -53,8 +53,8 @@
   <text class="step" x="499" y="110">2</text>
   <path class="flow" d="M734 133 H750" marker-end="url(#ahr-arrow)"/>
   <rect class="stage" x="756" y="94" width="218" height="78" rx="10"/>
-  <text class="n-title" x="865" y="127" text-anchor="middle">cut, join, pad</text>
-  <text class="n-sub" x="865" y="146" text-anchor="middle">chunks, concat, silence, tone</text>
+  <text class="n-title" x="865" y="127" text-anchor="middle">convert, cut, join</text>
+  <text class="n-sub" x="865" y="146" text-anchor="middle">encoder measured per machine</text>
   <text class="step" x="767" y="110">3</text>
   <path class="flow" d="M1000 126 H1016" marker-end="url(#ahr-arrow)"/>
   <text class="panel-label" x="1020" y="40">OUT</text>
